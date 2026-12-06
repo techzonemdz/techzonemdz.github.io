@@ -52,6 +52,16 @@ header{display:none}.top{display:none}.brand img{display:none}
 .store-price{display:block;color:#f2d28d;font-size:34px;margin:12px 0}.store-link{display:inline-block;text-align:center;padding:13px 18px;border-radius:12px;background:linear-gradient(110deg,#b51f2b,#741720);color:white;font-weight:950;border:1px solid #d8b76f}
 .malla-gallery{max-width:850px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}.malla-placeholder{padding:36px 12px;border:1px solid #704047;border-radius:15px;background:linear-gradient(135deg,#1b1b1b,#173a29,#36151b);text-align:center;font-weight:1000;font-size:22px;letter-spacing:3px;color:#fff5e9}.malla-placeholder small{font-size:10px;color:#e9c77a;letter-spacing:2px}.malla-deal{max-width:850px;margin:14px auto 0;padding:20px;border:1px solid #d8b76f;border-radius:16px;background:linear-gradient(100deg,#7f1721,#263a28);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.malla-deal div{display:flex;flex-direction:column;gap:7px}.malla-deal span{font-weight:850}.malla-deal strong{font-size:25px;color:#f2d28d}
 @media(max-width:650px){.xmas-banner{flex-direction:column;text-align:center}.store-card{grid-template-columns:1fr}.product-art{min-height:190px}.malla-gallery{grid-template-columns:1fr}}
+
+.malla-products{max-width:950px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.malla-product{padding:20px;border:1px solid #704047;border-radius:16px;background:linear-gradient(145deg,#211519,#17231b);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.malla-number{font-size:11px;font-weight:950;letter-spacing:2px;color:#e9c77a}
+.malla-product h3{font-size:19px;color:#fff5e9;margin:3px 0}
+.malla-product p{margin:0;color:#e1d4c8}
+.malla-product .malla-stock{color:#e9c77a;font-weight:800}
+.malla-product strong{font-size:28px;color:#f2d28d;margin:5px 0}
+.malla-product a{margin-top:auto;display:block;width:100%;text-align:center;padding:12px 9px;border-radius:11px;background:linear-gradient(110deg,#b51f2b,#741720);color:#fff;font-size:12px;font-weight:950;border:1px solid #d8b76f}
+@media(max-width:760px){.malla-products{grid-template-columns:1fr}}
 </style></head>
 <body>
 <main class="wrap">
@@ -98,8 +108,12 @@ header{display:none}.top{display:none}.brand img{display:none}
 </section>
 <section class="store-section" id="mallas" data-search="mallas old school shorts baño talles 32 40 metallica">
 <div class="store-heading"><span>☀️ COLECCIÓN VERANO</span><h2>Mallas Old School</h2><p>Varios modelos para elegir · Talles del 32 al 40</p></div>
-<div class="malla-gallery"><div class="malla-placeholder">MALLAS<br>OLD SCHOOL<br><small>MODELOS DISPONIBLES</small></div><div class="malla-placeholder">ESTILO<br>OLD SCHOOL<br><small>VERANO 2026</small></div></div>
-<div class="malla-deal"><div><span>🔥 1 por $22.000</span><strong>2 por $42.000</strong></div><a class="store-link" href="https://wa.me/5492612504425?text=Hola%2C%20quiero%20consultar%20por%20las%20Mallas%20Old%20School%20y%20los%20modelos%20disponibles.">CONSULTAR MODELOS</a></div>
+<div class="malla-products">
+<article class="malla-product"><div class="malla-number">MODELO 01</div><h3>Malla Old School gris con naranja</h3><p>📏 Talle 32</p><p class="malla-stock">¡Última unidad!</p><strong>$22.000</strong><a href="https://wa.me/5492612504425?text=Hola%2C%20quiero%20consultar%20por%20la%20malla%20gris%20con%20naranja%20talle%2032.">CONSULTAR POR WHATSAPP</a></article>
+<article class="malla-product"><div class="malla-number">MODELO 02</div><h3>Malla Old School negra con celeste</h3><p>📏 Talle 34</p><p class="malla-stock">2 unidades disponibles</p><strong>$22.000</strong><a href="https://wa.me/5492612504425?text=Hola%2C%20quiero%20consultar%20por%20la%20malla%20negra%20con%20celeste%20talle%2034.">CONSULTAR POR WHATSAPP</a></article>
+<article class="malla-product"><div class="malla-number">MODELO 03</div><h3>Malla Old School negra con naranja</h3><p>📏 Talle 38 · 2 unidades</p><p>📏 Talle 32 · última unidad</p><p class="malla-stock">Disponibilidad por talle</p><strong>$22.000</strong><a href="https://wa.me/5492612504425?text=Hola%2C%20quiero%20consultar%20por%20la%20malla%20negra%20con%20naranja%20talles%2038%20y%2032.">CONSULTAR POR WHATSAPP</a></article>
+</div>
+<div class="malla-deal"><div><span>🔥 Cada una $22.000</span><strong>2 por $42.000</strong></div><a class="store-link" href="https://wa.me/5492612504425?text=Hola%2C%20quiero%20consultar%20por%20las%20Mallas%20Old%20School%20y%20los%20modelos%20disponibles.">CONSULTAR MODELOS</a></div>
 </section>\n<section class="cart-page" id="cartPage"><div class="cart-head">🛒 Tu carrito</div><div id="items" class="empty"><span class="empty-icon">🛒</span><strong>Carrito vacío</strong>Agregá un producto al carrito para verlo acá.</div><button class="clear-cart" id="clearCart" onclick="clearCart()" style="display:none">🧹 Vaciar carrito</button><div class="total"><span>Total</span><span id="total">$0</span></div><a id="checkout" class="wa" href="#" target="_blank" rel="noopener" style="display:none">CONTACTAR POR WHATSAPP</a></section>
 </main>
 <footer class="footer">
