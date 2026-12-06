@@ -71,6 +71,41 @@ header{display:none}.top{display:none}.brand img{display:none}
 .malla-product strong{grid-column:3;grid-row:1/3;font-size:30px;white-space:nowrap;margin:0}
 .malla-product a{grid-column:3;grid-row:3;min-width:185px}
 @media(max-width:650px){.malla-product{grid-template-columns:1fr auto;padding:18px;column-gap:12px}.malla-number{grid-column:1/3;grid-row:auto;justify-self:start}.malla-product h3{grid-column:1/3;grid-row:auto}.malla-product p{grid-column:1/3}.malla-product strong{grid-column:1;grid-row:auto;font-size:27px}.malla-product a{grid-column:2;grid-row:auto;min-width:0;padding:11px 12px;font-size:11px}}
+
+/* Rediseño catálogo: tarjetas compactas como la referencia */
+:root{--bg:#070912;--panel:#111827;--cyan:#f4c928;--blue:#243047;--violet:#64748b;--pink:#f4c928;--white:#f8fafc;--muted:#aab4c5;--line:#293449}
+body{background:radial-gradient(ellipse at 50% -20%,#172238 0,transparent 50%),#070912;color:#f8fafc}
+.wrap{width:min(1280px,94%)}
+.hero{padding:12px 0 8px}.hero-art{width:min(280px,60vw);height:min(150px,32vw);margin-bottom:6px}.hero-art img{object-fit:contain}.hero-caption{margin-bottom:10px;color:#aab4c5}
+.hero-pills{display:none}
+.catalog-nav{display:flex;gap:10px;margin:14px 0}.catalog-tab{padding:10px 18px;border-radius:999px;background:#111827;border:1px solid #293449;font-size:13px}.catalog-tab.active{background:#111827!important;color:#f4c928!important;border:1px solid #f4c928;box-shadow:none}
+.catalog-tools{gap:12px;margin-bottom:24px}.searchbox{background:#111827;border:1px solid #293449;padding:12px 15px}
+.categories{gap:8px}.category{padding:9px 16px;background:#111827;border:1px solid #293449;color:#e2e8f0;font-size:13px}.category.active{background:#111827!important;border-color:#f4c928;color:#f4c928}
+.catalog-head{text-align:left;padding:10px 0 18px}.catalog-head h1{font-size:30px;letter-spacing:-.5px;background:none;color:#f8fafc;margin:0}.catalog-head p{display:none}
+#catalogo,.store-card,.malla-product{background:#111827;border:1px solid #293449;border-radius:16px;box-shadow:none}
+#catalogo{max-width:none;margin:0;width:100%;padding:10px;display:grid;grid-template-columns:1fr;gap:8px;align-content:start}
+.product .stage{height:190px;background:#0b1220;border-radius:12px}
+.product .slide img{object-fit:cover}
+.product .info{padding:8px 5px}.product .info h2{font-size:16px;margin:5px 0 8px}.product .desc{font-size:12px;color:#aab4c5}.product .desc ul{display:none}
+.product .tag{color:#f4c928;letter-spacing:1px}.product .price{font-size:22px;margin:6px 0;color:#f4c928}.product .stock{font-size:11px;margin-bottom:8px;color:#aab4c5}
+.quantity{padding:4px 7px;gap:10px;border-radius:10px;background:#0b1220;border-color:#293449}.quantity button{width:27px;height:27px;background:#172238}.primary{min-width:0;flex:1;padding:10px 12px;background:#f4c928;color:#111827;box-shadow:none;border-radius:10px}
+.xmas-banner{padding:18px 22px;margin:20px 0;background:linear-gradient(110deg,#111827,#172238);border:1px solid #293449;border-radius:16px}
+.xmas-banner span,.store-heading span{color:#f4c928;letter-spacing:1px}.xmas-banner h2{font-size:28px}.xmas-banner p{font-size:13px;color:#aab4c5}.xmas-snow{font-size:28px}
+.store-section{margin:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+.store-heading{grid-column:1/-1;text-align:left;margin:0 0 3px}.store-heading h2{font-size:22px;margin:4px 0;color:#f8fafc}.store-heading p{font-size:12px;margin:3px 0}
+.store-card{max-width:none;margin:0;padding:10px;display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.product-art{min-height:180px;height:180px;border-radius:11px;background:linear-gradient(145deg,#172238,#0b1220);font-size:58px;border:0}
+.product-art small{color:#f4c928}.store-card h3{font-size:15px;margin:3px 0;color:#f8fafc}.store-card p{font-size:12px;margin:2px 0;color:#aab4c5;line-height:1.4}.store-price{font-size:22px;margin:5px 0;color:#f4c928}
+.store-link,.malla-product a{background:#f4c928;color:#111827;border:0;border-radius:10px;padding:11px 10px;font-size:12px;font-weight:950}
+#mallas{grid-template-columns:1fr}.malla-products{max-width:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.malla-product{min-height:0;padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.malla-number{border:0;border-radius:999px;background:#263449;color:#f4c928;padding:6px 10px;font-size:10px}
+.malla-product h3{font-size:15px;color:#f8fafc}.malla-product p{font-size:12px;color:#aab4c5}.malla-product strong{font-size:22px;color:#f4c928}.malla-deal{max-width:none;background:#111827;border:1px solid #293449;border-radius:14px;padding:14px}.malla-deal strong{color:#f4c928}
+.footer{background:#090d17;border-color:#293449}.footer-brand{background:none;color:#f4c928}.socials a{color:#dbe3ef}
+.cart-page{background:#111827;border-color:#293449}
+@media(min-width:700px){#catalogo{grid-template-columns:repeat(4,minmax(0,1fr))}.product .stage{height:190px}}
+@media(max-width:900px){.store-section:not(#mallas){grid-template-columns:repeat(2,minmax(0,1fr))}.malla-products{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{width:94%}.store-section:not(#mallas){grid-template-columns:1fr 1fr;gap:9px}.store-card{padding:8px}.product-art{height:130px;min-height:130px}.store-card h3{font-size:13px}.store-price{font-size:20px}.store-link{font-size:10px;padding:10px 6px}.malla-products{grid-template-columns:1fr}.catalog-tab{font-size:12px;padding:9px 13px}.categories{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}.category{white-space:nowrap}}
 </style></head>
 <body>
 <main class="wrap">
@@ -85,7 +120,7 @@ header{display:none}.top{display:none}.brand img{display:none}
 </div>
 <section class="catalog-tools">
 <input class="searchbox" id="search" type="search" placeholder="Buscar producto... (ej.: AirPods, JBL)" oninput="filterProducts()">
-<div class="categories"><button class="category active" onclick="setCategory(this)">Todos</button><button class="category" onclick="setCategory(this)">Electrónica</button><button class="category" onclick="setCategory(this)">Ropa y zapas</button><button class="category" onclick="setCategory(this)">Vasos</button></div>
+<div class="categories"><button class="category active" onclick="setCategory(this)">Todos</button><button class="category" onclick="setCategory(this)">Electrónica</button><button class="category" onclick="setCategory(this)">Mallas</button><button class="category" onclick="setCategory(this)">Zapatillas</button><button class="category" onclick="setCategory(this)">Vasos</button></div>
 </section>
 <article class="product" id="catalogo" data-search="airpods pro 2 premium auriculares bluetooth electrónica audio inalámbrico">
 <div class="gallery">
@@ -146,7 +181,7 @@ function changeQty(n){quantity=Math.max(0,quantity+n);renderCart()}
 function clearCart(){quantity=0;renderCart()}
 function showCatalog(){document.body.classList.remove('cart-view');document.getElementById('cartPage').classList.remove('active');document.querySelectorAll('.catalog-tab').forEach((b,i)=>b.classList.toggle('active',i===0));document.getElementById('catalogo').classList.add('viewing');window.scrollTo({top:0,behavior:'smooth'})}
 function setCategory(btn){document.querySelectorAll('.category').forEach(b=>b.classList.remove('active'));btn.classList.add('active');filterProducts()}
-function filterProducts(){const q=(document.getElementById('search').value||'').toLowerCase().trim();const category=document.querySelector('.category.active')?.textContent.trim()||'Todos';const cards=[...document.querySelectorAll('#catalogo,.store-section')];cards.forEach(card=>{const text=((card.dataset.search||'')+' '+card.innerText).toLowerCase();const okCategory=category==='Todos'||(category==='Electrónica'&&card.id==='catalogo')||(category==='Ropa y zapas'&&(card.id==='zapatillas'||card.id==='mallas'))||(category==='Vasos'&&card.id==='vasos');card.style.display=(!q||text.includes(q))&&okCategory?'':'none'})}
+function filterProducts(){const q=(document.getElementById('search').value||'').toLowerCase().trim();const category=document.querySelector('.category.active')?.textContent.trim()||'Todos';const cards=[...document.querySelectorAll('#catalogo,.store-section')];cards.forEach(card=>{const text=((card.dataset.search||'')+' '+card.innerText).toLowerCase();const okCategory=category==='Todos'||(category==='Electrónica'&&card.id==='catalogo')||(category==='Mallas'&&card.id==='mallas')||(category==='Zapatillas'&&card.id==='zapatillas')||(category==='Vasos'&&card.id==='vasos');card.style.display=(!q||text.includes(q))&&okCategory?'':'none'})}
 function openCart(){document.body.classList.add('cart-view');document.querySelectorAll('.catalog-tab').forEach((b,i)=>b.classList.toggle('active',i===1));document.getElementById('cartPage').classList.add('active');renderCart();window.scrollTo({top:0,behavior:'smooth'})}
 function closeCart(){showCatalog()}
 function showSlide(n){currentSlide=(n+3)%3;document.getElementById('slides').style.transform='translateX(-'+(currentSlide*100)+'%)';document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===currentSlide))}
